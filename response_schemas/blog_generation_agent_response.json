@@ -1,0 +1,42 @@
+{
+  "agent_name": "Blog Generation Agent",
+  "agent_id": "69a2a2746a12526be6e07028",
+  "description": "Generates structured, brand-consistent blog posts based on user-provided topic, tone, language, and word count. Uses uploaded past blogs as RAG context to match brand vocabulary, sentence structure, and writing style.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "introduction": "string",
+    "body": [
+      {
+        "heading": "string",
+        "content": "string"
+      }
+    ],
+    "conclusion": "string",
+    "metadata": {
+      "word_count": "number",
+      "tone": "string",
+      "language": "string",
+      "topic": "string"
+    }
+  },
+  "example_response": {
+    "title": "The blog post title",
+    "introduction": "The blog introduction paragraph",
+    "body": [
+      {
+        "heading": "Section heading",
+        "content": "Section content"
+      }
+    ],
+    "conclusion": "The blog conclusion paragraph",
+    "metadata": {
+      "word_count": 0,
+      "tone": "The tone used",
+      "language": "The language used",
+      "topic": "The topic covered"
+    }
+  }
+}

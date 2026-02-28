@@ -1,0 +1,67 @@
+{
+  "agent_name": "Blog History Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "BlogHistoryResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "blogs": {
+            "type": "array",
+            "description": "Array of previously generated blogs",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Blog title"
+                },
+                "date": {
+                  "type": "string",
+                  "description": "Date generated"
+                },
+                "tone": {
+                  "type": "string",
+                  "description": "Tone used"
+                },
+                "language": {
+                  "type": "string",
+                  "description": "Language used"
+                },
+                "word_count": {
+                  "type": "number",
+                  "description": "Word count"
+                },
+                "snippet": {
+                  "type": "string",
+                  "description": "2-line snippet/summary"
+                },
+                "full_content": {
+                  "type": "string",
+                  "description": "Full blog content in markdown"
+                }
+              },
+              "required": ["title", "date", "tone", "language", "word_count", "snippet", "full_content"],
+              "additionalProperties": false
+            }
+          },
+          "total_count": {
+            "type": "number",
+            "description": "Total number of blogs"
+          },
+          "message": {
+            "type": "string",
+            "description": "Status message"
+          }
+        },
+        "required": ["blogs", "total_count", "message"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

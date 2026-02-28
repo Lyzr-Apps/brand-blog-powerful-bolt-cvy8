@@ -1,0 +1,74 @@
+{
+  "agent_name": "Blog Generation Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "BlogGenerationResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "The blog post title"
+          },
+          "introduction": {
+            "type": "string",
+            "description": "The blog introduction paragraph"
+          },
+          "body": {
+            "type": "array",
+            "description": "Array of body sections",
+            "items": {
+              "type": "object",
+              "properties": {
+                "heading": {
+                  "type": "string",
+                  "description": "Section heading"
+                },
+                "content": {
+                  "type": "string",
+                  "description": "Section content"
+                }
+              },
+              "required": ["heading", "content"],
+              "additionalProperties": false
+            }
+          },
+          "conclusion": {
+            "type": "string",
+            "description": "The blog conclusion paragraph"
+          },
+          "metadata": {
+            "type": "object",
+            "properties": {
+              "word_count": {
+                "type": "number",
+                "description": "Actual word count of the blog"
+              },
+              "tone": {
+                "type": "string",
+                "description": "The tone used"
+              },
+              "language": {
+                "type": "string",
+                "description": "The language used"
+              },
+              "topic": {
+                "type": "string",
+                "description": "The topic covered"
+              }
+            },
+            "required": ["word_count", "tone", "language", "topic"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["title", "introduction", "body", "conclusion", "metadata"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

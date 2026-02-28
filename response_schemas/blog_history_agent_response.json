@@ -1,0 +1,38 @@
+{
+  "agent_name": "Blog History Agent",
+  "agent_id": "69a2a2743ce1cadc5d8c9955",
+  "description": "Retrieves, lists, and summarizes previously generated blogs for the user. Allows users to review, compare, and revisit past content.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "blogs": [
+      {
+        "title": "string",
+        "date": "string",
+        "tone": "string",
+        "language": "string",
+        "word_count": "number",
+        "snippet": "string",
+        "full_content": "string"
+      }
+    ],
+    "total_count": "number",
+    "message": "string"
+  },
+  "example_response": {
+    "blogs": [
+      {
+        "title": "Blog title",
+        "date": "Date generated",
+        "tone": "Tone used",
+        "language": "Language used",
+        "word_count": 0,
+        "snippet": "2-line snippet/summary",
+        "full_content": "Full blog content in markdown"
+      }
+    ],
+    "total_count": 0,
+    "message": "Status message"
+  }
+}
